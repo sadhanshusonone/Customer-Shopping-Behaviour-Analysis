@@ -81,6 +81,4 @@ Developed an interactive Customer Behaviour Dashboard featuring:
 This project demonstrates an end-to-end data analysis workflow, from data cleaning and exploratory analysis in Python to business analysis using MySQL and interactive visualization in Power BI. The insights help understand customer purchasing behavior and support data-driven business decisions.
 
 ## Author
-Your Name
-
-**GitHub:** [Your GitHub Profile](https://github.com/yourusername)
+Sadhanshu Rajesh Sonone
